@@ -1,0 +1,724 @@
+
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("fonts/playfair-regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("fonts/playfair-italic.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("fonts/inter-regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("fonts/inter-bold.ttf") format("truetype");
+    font-weight: 700;
+}
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0A0A0D;
+    color: #F8F7FA;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+main {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 6%;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+h3 {
+    font-size: 26px;
+    margin: 15px 0;
+}
+
+p {
+    font-size: 16px;
+    color: #D8CFF0;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    min-width: 0;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    color: #96939F;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+
+
+a:link {
+    color: #A78BFA;
+}
+
+a:visited {
+    color: #D8CFF0;
+}
+
+a:hover {
+    color: #FFFFFF;
+}
+
+a:active {
+    color: #A78BFA;
+}
+
+
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #D8CFF0;
+    outline-offset: 5px;
+}
+
+
+.site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 28px 6%;
+    border-bottom: 1px solid #34303F;
+}
+
+.site-header .logo {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: #F8F7FA;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #A78BFA;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    font-size: 14px;
+    text-decoration: none;
+}
+
+nav a:link,
+nav a:visited {
+    color: #D8CFF0;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+}
+
+nav a:active {
+    color: #A78BFA;
+}
+
+nav a[aria-current="page"] {
+    color: #A78BFA;
+    border-bottom: 1px solid #A78BFA;
+    padding-bottom: 5px;
+}
+
+
+
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 0;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #A78BFA;
+}
+
+.hero h1 em {
+    display: block;
+    color: #A78BFA;
+    font-weight: 400;
+    margin-top: 12px;
+}
+
+.intro {
+    font-size: 18px;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.hero-image figcaption {
+    text-align: center;
+}
+
+
+
+
+.button {
+    display: inline-block;
+    padding: 13px 24px;
+    border: 1px solid #A78BFA;
+    border-radius: 3px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.button:link,
+.button:visited {
+    color: #D8CFF0;
+}
+
+.button:hover {
+    background-color: #A78BFA;
+    color: #0A0A0D;
+}
+
+.button:active {
+    background-color: #D8CFF0;
+    color: #0A0A0D;
+}
+
+.text-link {
+    display: inline-block;
+    font-size: 14px;
+    margin: 15px 0 15px 15px;
+}
+
+
+
+
+.content-section {
+    padding: 65px 0;
+    border-top: 1px solid #34303F;
+}
+
+.section-intro {
+    max-width: 760px;
+    margin-bottom: 35px;
+}
+
+
+
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.content-card {
+    background-color: #191722;
+    border: 1px solid #34303F;
+    border-radius: 4px;
+    padding: 30px;
+}
+
+.card-number {
+    color: #A78BFA;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.content-card p {
+    line-height: 1.8;
+}
+
+
+
+
+.closing-section {
+    padding: 70px 0;
+    border-top: 1px solid #34303F;
+}
+
+.closing-section h2 {
+    max-width: 900px;
+}
+
+.closing-section p {
+    max-width: 700px;
+}
+
+.closing-section .button {
+    margin-top: 15px;
+}
+
+
+
+
+.site-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 35px 6%;
+    border-top: 1px solid #34303F;
+}
+
+.site-footer p {
+    font-size: 12px;
+    color: #96939F;
+    margin: 5px 0;
+}
+
+.site-footer .footer-brand {
+    font-size: 24px;
+    font-weight: 700;
+    color: #F8F7FA;
+    letter-spacing: -1px;
+}
+
+
+
+@media (min-width: 768px) {
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        padding: 100px 0;
+    }
+
+    h1 {
+        font-size: 60px;
+    }
+
+    h2 {
+        font-size: 42px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .content-card {
+        padding: 40px;
+    }
+
+    .content-section,
+    .closing-section {
+        padding: 90px 0;
+    }
+
+    .site-footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+}
+
+
+
+@media (min-width: 1200px) {
+
+    h1 {
+        font-size: 72px;
+    }
+
+    h2 {
+        font-size: 48px;
+    }
+
+    .hero {
+        gap: 80px;
+    }
+
+}
+
+
+/* =========================================
+   12. THE VISION PAGE
+   ========================================= */
+
+.vision-hero {
+    padding: 70px 0;
+}
+
+.vision-hero h1 em {
+    color: #A78BFA;
+    font-weight: 400;
+}
+
+.vision-hero .intro {
+    max-width: 700px;
+}
+
+.vision-image {
+    margin-top: 40px;
+}
+
+.vision-image img {
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 4px;
+}
+
+.vision-image figcaption {
+    text-align: center;
+}
+
+
+/* 13. INTERACTIVE PRINCIPLES
+   Flexbox arranges the buttons and allows them
+   to wrap on smaller screens. */
+
+.principle-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.principle-button {
+    background-color: transparent;
+    color: #D8CFF0;
+    border: 1px solid #A78BFA;
+    border-radius: 3px;
+    padding: 12px 20px;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.principle-button:hover {
+    background-color: #191722;
+    color: #FFFFFF;
+}
+
+/* JavaScript will move the selected class
+   between buttons when the user clicks. */
+
+.principle-button.selected {
+    background-color: #A78BFA;
+    color: #0A0A0D;
+}
+
+.principle-display {
+    background-color: #191722;
+    border-left: 3px solid #A78BFA;
+    padding: 25px;
+    min-height: 180px;
+}
+
+.principle-display h3 {
+    color: #A78BFA;
+    margin-top: 0;
+}
+
+.principle-display p {
+    max-width: 800px;
+}
+
+
+/* 14. VISION PAGE RESPONSIVE LAYOUT */
+
+@media (min-width: 768px) {
+
+    .vision-hero {
+        padding: 100px 0;
+    }
+
+    .vision-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .vision-grid .content-card {
+        padding: 25px;
+    }
+
+    .principle-display {
+        padding: 40px;
+    }
+
+}
+
+@media (min-width: 1200px) {
+
+    .vision-grid .content-card {
+        padding: 35px;
+    }
+
+}
+
+/* Responsive homepage image sizing */
+
+.hero-text,
+.hero-image {
+    min-width: 0;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Responsive layout corrections */
+
+.hero {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.card-grid {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 72px);
+}
+
+h2 {
+    font-size: clamp(26px, 3.5vw, 48px);
+}
+
+@media (min-width: 768px) {
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vision-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .hero,
+    .vision-hero {
+        padding: 40px 0;
+    }
+
+    .hero-image {
+        max-width: 400px;
+    }
+
+    .vision-image {
+        margin-top: 25px;
+    }
+
+    .content-card {
+        padding: 24px;
+    }
+
+    .text-link {
+        display: block;
+        margin-left: 0;
+    }
+
+}
+
+
+/* =========================================
+   19. RESPONSIVE MULTIMEDIA
+   ========================================= */
+
+/* Video scales proportionally with the viewport */
+
+.burden-video {
+    width: 100%;
+    max-width: 960px;
+    margin: 35px auto;
+}
+
+.burden-video video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #34303F;
+    border-radius: 4px;
+    background-color: #0A0A0D;
+}
+
+.burden-video figcaption {
+    text-align: center;
+}
+
+.video-transcript {
+    max-width: 960px;
+    margin: 30px auto 0;
+    padding: 25px;
+    background-color: #191722;
+    border-left: 3px solid #A78BFA;
+}
+
+.video-transcript h3 {
+    margin-top: 0;
+}
+
+.source-credit {
+    font-size: 13px;
+    color: #96939F;
+}
+
+@media (min-width: 768px) {
+
+    .video-transcript {
+        padding: 35px;
+    }
+
+}
+
+
+/* =========================================
+   FOUNDER PAGE — RESPONSIVE LAYOUT FIX
+   ========================================= */
+
+/* Mobile: single-column layout */
+
+.founder-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 35px;
+    padding: 50px 0;
+}
+
+.founder-image {
+    width: 100%;
+    max-width: 420px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+/* Restrict portrait size and preserve proportions */
+
+.founder-image img {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 4px;
+}
+
+.founder-image figcaption {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.founder-text {
+    min-width: 0;
+}
+
+.founder-text h1 {
+    font-size: clamp(36px, 5vw, 72px);
+}
+
+.founder-text h1 em {
+    color: #A78BFA;
+}
+
+.founder-text h2 {
+    font-size: clamp(26px, 3vw, 36px);
+}
+
+/* Desktop: portrait on left, biography on right */
+
+@media (min-width: 768px) {
+
+    .founder-hero {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        gap: 50px;
+        padding: 80px 0;
+    }
+
+}
+
+@media (min-width: 1200px) {
+
+    .founder-hero {
+        gap: 80px;
+    }
+
+}
+

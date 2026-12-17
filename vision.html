@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vision | Mindspan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Shared header with the current page identified for accessibility -->
+    <header class="site-header">
+        <a class="logo" href="index.html">mindspan<span>.</span></a>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="vision.html" aria-current="page">The Vision</a></li>
+                <li><a href="founder.html">The Founder</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Editorial introduction to Mindspan's long-term vision -->
+        <section class="vision-hero">
+
+            <p class="eyebrow">02 / THE VISION</p>
+
+            <h1>Beyond the <em>therapy room.</em></h1>
+
+            <p class="intro">
+                Reimagining the relationship between artificial
+                intelligence, human understanding and mental healthcare.
+            </p>
+
+            <figure class="vision-image">
+                <img src="images/vision.jpg"
+                     srcset="images/vision-2x.jpg 2x"
+                     width="960"
+                     height="540"
+                     alt="Flowing translucent purple ribbons representing interconnected intelligence">
+
+                <figcaption>
+                    An abstract interpretation of interconnected
+                    intelligence. AI-generated artwork.
+                </figcaption>
+            </figure>
+
+        </section>
+
+        <!-- Three principles displayed using a responsive CSS Grid -->
+        <section id="approach" class="content-section">
+
+            <p class="eyebrow">A DIFFERENT APPROACH</p>
+
+            <h2>Intelligence that grows with you.</h2>
+
+            <p class="section-intro">
+                Mindspan begins with the idea that psychological
+                support should not be limited to isolated moments
+                of intervention. Instead, technology could help
+                create a more continuous and personalized experience
+                of understanding ourselves.
+            </p>
+
+            <div class="card-grid vision-grid">
+
+                <article class="content-card">
+                    <p class="card-number">01</p>
+
+                    <h3>Continuous support</h3>
+
+                    <p>
+                        Emotional experiences occur throughout everyday
+                        life. Mindspan imagines a space where people
+                        can reflect, express themselves and access
+                        support beyond scheduled appointments.
+                    </p>
+                </article>
+
+                <article class="content-card">
+                    <p class="card-number">02</p>
+
+                    <h3>Personalized intelligence</h3>
+
+                    <p>
+                        Rather than treating every conversation as an
+                        isolated interaction, AI could develop a deeper
+                        understanding of individual communication
+                        preferences, experiences and goals over time,
+                        with informed user consent.
+                    </p>
+                </article>
+
+                <article class="content-card">
+                    <p class="card-number">03</p>
+
+                    <h3>Responsible innovation</h3>
+
+                    <p>
+                        Innovation in mental healthcare must be
+                        accompanied by privacy, transparency,
+                        clinical research and appropriate safeguards.
+                        Technology should empower individuals without
+                        compromising their autonomy.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Interactive section prepared for external JavaScript.
+             A button will update the paragraph and selected state. -->
+        <section id="principles" class="content-section">
+
+            <p class="eyebrow">THE FOUNDING PRINCIPLES</p>
+
+            <h2>What should the future prioritize?</h2>
+
+            <p>
+                Select a principle to explore the thinking behind Mindspan.
+            </p>
+
+            <div class="principle-buttons">
+
+                <button type="button"
+                        class="principle-button selected"
+                        id="accessibility-button"
+                        aria-pressed="true">
+                    Accessibility
+                </button>
+
+                <button type="button"
+                        class="principle-button"
+                        id="personalization-button"
+                        aria-pressed="false">
+                    Personalization
+                </button>
+
+                <button type="button"
+                        class="principle-button"
+                        id="trust-button"
+                        aria-pressed="false">
+                    Trust
+                </button>
+
+            </div>
+
+            <!-- JavaScript will update this content when a button is clicked -->
+            <div class="principle-display" aria-live="polite">
+
+                <h3 id="principle-title">Accessibility</h3>
+
+                <p id="principle-description">
+                    Psychological support should be easier to access,
+                    regardless of financial circumstances, location
+                    or familiarity with traditional mental healthcare.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Long-term vision and navigation to the founder page -->
+        <section class="closing-section">
+
+            <p class="eyebrow">THE LONG-TERM VISION</p>
+
+            <h2>
+                Not simply another application.
+                A different way of thinking about mental healthcare.
+            </h2>
+
+            <p>
+                Mindspan is a concept-stage exploration of how artificial
+                intelligence could contribute to the future of mental
+                healthcare. Its ambition extends beyond individual
+                conversations toward a more connected, accessible
+                and human-centered system of support.
+            </p>
+
+            <p>
+                Realizing this vision will require careful research,
+                collaboration with healthcare professionals and
+                continuous evaluation of safety and effectiveness.
+            </p>
+
+            <a class="button" href="founder.html">Meet the founder</a>
+
+            <a class="text-link" href="#approach">Revisit our approach</a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div>
+            <p class="footer-brand">mindspan.</p>
+            <p>A founding vision for the future of mental healthcare.</p>
+        </div>
+
+        <div>
+            <p>Website created by Maggie Wu &copy; 2026</p>
+            <p>Mindspan is a concept-stage project, not a clinical service.</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
